@@ -213,3 +213,133 @@ nav{
 
 }
 /*  Meet the css part ends here */
+/* Secure spot css starts here */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background-color:#f8f8f8;
+}
+
+.pricing{
+
+    width:1200px;
+    margin:80px auto;
+
+}
+
+.pricing h1{
+
+    text-align:center;
+    font-size:45px;
+
+}
+
+.subtitle{
+
+    text-align:center;
+    color:gray;
+    margin-top:10px;
+    margin-bottom:50px;
+
+}
+
+.cards{
+
+    display:flex;
+    justify-content:space-between;
+
+}
+
+.plan-card{
+
+    width:350px;
+    background:white;
+    border:1px solid lightgray;
+    border-radius:8px;
+    padding:20px;
+
+}
+
+.pro{
+
+    background:#101c2c;
+    color:white;
+
+}
+
+.plan{
+
+    color:blue;
+    font-size:12px;
+    font-weight:bold;
+
+}
+
+.plan-card h2{
+
+    font-size:45px;
+    margin-top:10px;
+
+}
+
+.price{
+
+    color:gray;
+    margin-bottom:20px;
+
+}
+
+.pro .price{
+
+    color:#d1d5db;
+
+}
+
+hr{
+
+    margin-bottom:20px;
+
+}
+
+ul{
+
+    margin-left:20px;
+
+}
+
+li{
+
+    margin-bottom:12px;
+
+}
+
+
+
+.plan-card button{
+     width:100%;
+    margin-top:25px;
+    padding:12px;
+    border-radius:6px;
+    cursor:pointer;
+
+    border:1px solid blue;
+    background:white;
+    color:blue;
+
+}
+
+.pro button{
+
+    background:#2563eb;
+    color:white;
+    border:none;
+
+}
+
+/* Secure spot css ends here */
+/*  */
