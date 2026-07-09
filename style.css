@@ -1,0 +1,44 @@
+/* nav bar css part starts */
+header{
+
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width:1200px;
+    margin:auto;
+}
+.name{
+    font-size: small;
+}
+.logo{
+    justify-self:start;
+}
+.options{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    justify-self:center;
+    color:#90b8e6;
+    font-size:15px;
+
+}
+.bluebutton{
+    justify-self:end;
+        background:#2F61F4;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 28px;
+
+    border-radius:10px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+}
+
+/* nav bar css part ends */
