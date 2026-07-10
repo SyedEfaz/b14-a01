@@ -405,4 +405,32 @@ li{
 }
 /*  placeholder section:faq question answering that netizens might have css part ends here   */
 /* footer css part starts here */
+.site-footer{
+    background:#101c2c;
+    border-top:2px solid #2F61F4;
+    padding:20px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.footer-text{
+    color:#9ca3af;
+    font-size:14px;
+}
+
+.footer-links{
+    display:flex;
+    gap:25px;
+}
+
+.footer-links p{
+    color:#9ca3af;
+    font-size:14px;
+    text-decoration:none;
+}
+
+.footer-links p:hover{
+    color:white;
+}
 /* footer css part ends here  */

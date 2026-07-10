@@ -5,6 +5,6 @@ i just learned basic html and css so whats the most interesting and fun thing i 
 
 
 
-what is a fac accordation can you explain me how it actually works and what is expected from the interface itself , like how is it supposed to be something unique using basic css and html
+what is a faq accordation can you explain me how it actually works and what is expected from the interface itself , like how is it supposed to be something unique using basic css and html
 
 make 5 questions with 3 exisiting questions 
