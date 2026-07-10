@@ -214,11 +214,7 @@ nav{
 }
 /*  Meet the css part ends here */
 /* Secure spot css starts here */
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
+
 
 body{
     font-family:Arial, sans-serif;
@@ -353,13 +349,13 @@ li{
     text-align:center;
     font-size:40px;
     font-weight:bold;
-    color:#1d4ed8;
+    color:#044202;
     margin-bottom:35px;
 }
 
 .faq-item{
     background:linear-gradient(to right, #dbeafe, #ffffff);
-    border:2px solid #2F61F4;
+    border:2px solid #043c5d;
     border-radius:12px;
     padding:18px 24px;
     margin-bottom:18px;
@@ -368,12 +364,12 @@ li{
 .faq-item summary{
     font-weight:bold;
     font-size:18px;
-    color:#1e3a8a;
+    color:#08a5a8;
     cursor:pointer;
 }
 
 .faq-item summary::marker{
-    color:#2F61F4;
+    color:#1845ca;
     font-size:20px;
 }
 
@@ -381,33 +377,33 @@ li{
     margin-top:12px;
     padding:12px;
     background:#fef9c3;
-    border-left:4px solid #facc15;
+    border-left:4px solid #076e2a;
     border-radius:6px;
-    color:#374151;
+    color:#0b3476;
     font-size:15px;
 }
 
 .faq-item:nth-child(odd){
-    border-color:#2F61F4;
+    border-color:#031751;
 }
 
 .faq-item:nth-child(even){
-    border-color:#7c3aed;
+    border-color:#360689;
     background:linear-gradient(to right, #ede9fe, #ffffff);
 }
 
 .faq-item:nth-child(even) summary{
-    color:#5b21b6;
+    color:#400d92;
 }
 
 .faq-item:nth-child(even) summary::marker{
-    color:#7c3aed;
+    color:#1f054d;
 }
 /*  placeholder section:faq question answering that netizens might have css part ends here   */
 /* footer css part starts here */
 .site-footer{
     background:#101c2c;
-    border-top:2px solid #2F61F4;
+    border-top:2px solid #0d43e3;
     padding:20px 40px;
     display:flex;
     justify-content:space-between;
@@ -415,7 +411,7 @@ li{
 }
 
 .footer-text{
-    color:#9ca3af;
+    color:#7498d4;
     font-size:14px;
 }
 
